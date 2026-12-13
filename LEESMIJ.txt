@@ -1,0 +1,32 @@
+CARTOONS & DE KOUDE OORLOG - vernieuwde site
+=============================================
+
+Startpagina: index.html
+Opmaak:      style.css  (alle kleuren staan bovenaan, onder :root)
+Plaatjes:    foto, cartoons, symbolen
+
+De site bestaat uit gewone HTML-bestanden zonder FrontPage-onderdelen,
+zonder database en zonder serverscripts. Hij werkt op elke webserver.
+
+Online zetten via GitHub Pages
+------------------------------
+1. Maak een nieuwe repository (bijv. "koude-oorlog-cartoons").
+2. Upload de INHOUD van deze map (index.html moet in de hoofdmap staan).
+3. Settings > Pages > Branch: main, map: / (root) > Save.
+4. Na een minuut staat de site op
+   https://<accountnaam>.github.io/koude-oorlog-cartoons/
+
+Op SharePoint
+-------------
+SharePoint Online toont geüploade .html-bestanden niet als webpagina
+(ze worden gedownload). Zet de site daarom eerst online (bijv. via
+GitHub Pages) en:
+- maak op de SharePoint-pagina een knop of link naar die website, of
+- gebruik het webonderdeel "Insluiten" met de URL van de site
+  (de beheerder moet het domein dan wel toestaan onder
+  "HTML-veldbeveiliging").
+
+Wijzigen
+--------
+Elke pagina kun je met Kladblok of VS Code bewerken. De tekst staat
+tussen <div class="content"> en </div>.
